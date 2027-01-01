@@ -231,8 +231,8 @@ body {
 }
 .heart-stage {
   position: relative;
-  width: min(560px, 98vw);
-  height: min(520px, 96vw);
+  width: min(460px, 92vw);
+  height: min(420px, 84vw);
   filter: drop-shadow(0 0 18px rgba(255, 79, 163, 0.55));
 }
 .heart-outline {
@@ -255,8 +255,8 @@ body {
 }
 .heart-photo {
   position: absolute;
-  width: clamp(68px, 14vw, 88px);
-  height: clamp(68px, 14vw, 88px);
+  width: clamp(88px, 21vw, 124px);
+  height: clamp(88px, 21vw, 124px);
   object-fit: cover;
   border-radius: 14px;
   border: 2px solid rgba(255, 220, 240, 0.92);
